@@ -1,0 +1,43 @@
+<div class="projects-container">
+
+  <h1 class="page-title">My Projects</h1>
+
+  <!-- FIRST GRADING -->
+  <h2 class="grading-title">First Grading</h2>
+  <hr>
+  <br>
+  <div class="project-list">
+    <div class="project-card" *ngFor="let p of firstGrading" (click)="openProject(p.url)">
+      <h3>{{ p.title }}</h3>
+      <p class="project-description">{{ p.description }}</p>
+    </div>
+  </div>
+  <br>
+
+  
+
+  <!-- MIDTERMS -->
+   <br>
+  <h2 class="grading-title">Midterms</h2>
+  <hr>
+  <br>
+  <div class="project-list">
+    <div class="project-card" *ngFor="let p of midterms" (click)="openProject(p.url)">
+      <h3>{{ p.title }}</h3>
+      <p class="project-description">{{ p.description }}</p>
+    </div>
+  </div>
+  <br>
+
+  <!-- FINALS -->
+  <h2 class="grading-title">Finals</h2>
+  <hr>
+      <br>
+  <div class="project-list">
+    <div class="project-card" *ngFor="let p of finals" (click)="openProject(p.url)">
+      <h3>{{ p.title }}</h3>
+      <p class="project-description">{{ p.description }}</p>
+    </div>
+  </div>
+
+</div>

@@ -1,1 +1,291 @@
-/* You can add global styles to this file, and also import other style files */
+/* ===========================
+   GLOBAL BACKGROUND
+=========================== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url('https://leantechniques.com/app/uploads/2024/02/customer-experience-scaled.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+/* ===========================
+   NAVIGATION BAR (Glass)
+=========================== */
+.nav {
+  width: 100%;
+  padding: 15px 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-inner {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 1.6rem;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-menu a {
+  color: #dcdcdc;
+  text-decoration: none;
+  padding: 5px 0;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  color: white;
+}
+
+.nav-menu a.active::after,
+.nav-menu a:hover::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  left: 0;
+  bottom: -3px;
+  background: white;
+  border-radius: 2px;
+}
+
+/* ===========================
+   HERO SECTION (Home Page)
+=========================== */
+.hero-section {
+  margin-top: 100px;
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(6px);
+  width: 85%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 20px;
+  padding-bottom: 40px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: 3px solid white;
+  margin-bottom: 15px;
+}
+
+.name-title {
+  font-size: 2.6rem;
+  margin: 10px 0;
+}
+
+.description {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  color: #dddddd;
+  line-height: 1.6rem;
+}
+
+.contact-section {
+  margin-top: 25px;
+  font-size: 1.1rem;
+}
+
+.contact-section a {
+  color: #5ebcff;
+  text-decoration: none;
+}
+
+.contact-section a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   PROJECTS PAGE — MATCH NAV/HOME GLASS THEME
+=========================== */
+
+.projects-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  color: white;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 25px;
+}
+
+/* Section titles */
+.grading-title {
+  font-size: 1.8rem;
+  margin-top: 35px;
+  margin-bottom: 12px;
+  color: white;
+  opacity: 0.85;
+}
+
+/* Project grid */
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+/* Card — EXACT style of hero container + nav background */
+.project-card {
+  backdrop-filter: blur(6px);
+  border-radius: 18px;
+  padding: 22px;
+  text-align: center;
+  cursor: pointer;
+  background: rgba(0,0,0,0.45);
+
+  border: 1px solid rgba(255,255,255,0.15); /* same as hero/nav */
+  box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+
+  transition: 0.25s ease;
+}
+
+/* Hover — subtle lift like hero */
+.project-card:hover {
+  background: rgba(0,0,0,0.75);
+  transform: translateY(-4px);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.5);
+  border: white solid 1px;
+}
+
+/* Title inside card */
+.project-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+/* Button — match glass theme */
+.visit-btn {
+  margin-top: 10px;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 8px 14px;
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+  backdrop-filter: blur(4px);
+}
+
+/* Hover — simple, no color */
+.visit-btn:hover {
+  background: rgba(255,255,255,0.18);
+  border-color: rgba(255,255,255,0.35);
+}
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+@media (max-width: 700px) {
+  .nav-inner {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-section {
+    width: 95%;
+    padding: 20px;
+  }
+}
+
+
+
+
+
+
+
+.project-description {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  opacity: 0.55; /* subtle by default */
+  transition: 0.25s ease;
+}
+
+.project-card:hover .project-description {
+  opacity: 0.9; /* becomes readable on hover */
+}
+
+
+/* Reflection Container (Glass Panel) */
+.reflection-container {
+  width: 85%;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px 35px;
+
+  background: rgba(0, 0, 0, 0.55); /* same as hero and nav */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+
+  color: white;
+}
+
+/* Title */
+.reflection-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+}
+
+/* Text Paragraphs */
+.reflection-text {
+  font-size: 1.15rem;
+  line-height: 1.7rem;
+  margin-bottom: 18px;
+  text-align: justify;
+  color: #e6e6e6;
+}
+
+/* Slight hover brighten effect */
+.reflection-container:hover {
+  background: rgba(0, 0, 0, 0.60);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.55);
+  transition: 0.3s ease;
+}
